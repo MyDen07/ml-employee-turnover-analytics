@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+
+# Secrets
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Data (avoid big raw files)
+data/raw/
+data/full/
+
+# Archives
+*.zip
+*.7z
+*.rar
